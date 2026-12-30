@@ -1,5 +1,5 @@
-const BUY_TAX = 0.25;
-const SELL_TAX = 0.20;
+const BUY_TAX = 0.1765;
+const SELL_TAX = 0.15;
 
 function calculateTax(value, mode) {
   const numericValue = Number(value);

@@ -91,13 +91,13 @@ with st.container(border=False):
     )
 
     if buying_value is not None:
-        buying_tax = buying_value * 0.25
+        buying_tax = buying_value * 0.1765
         total_buying_cost = buying_value + buying_tax
     else:
         buying_tax = total_buying_cost = None
 
     if selling_value is not None:
-        selling_tax = selling_value * 0.20
+        selling_tax = selling_value * 0.15
         net_selling_value = selling_value - selling_tax
     else:
         selling_tax = net_selling_value = None
@@ -124,10 +124,10 @@ with st.container(border=False):
         )
 
     render_amount("Buying Value", buying_value)
-    render_amount("Buying Tax (25%)", buying_tax, "tax")
+    render_amount("Buying Tax (17.65%)", buying_tax, "tax")
     render_amount("Total Buying Cost", total_buying_cost)
     render_amount("Selling Value", selling_value)
-    render_amount("Selling Tax (20%)", selling_tax, "tax")
+    render_amount("Selling Tax (15%)", selling_tax, "tax")
     render_amount("Net Selling Value", net_selling_value)
     render_amount("PROFIT", profit, "profit" if profit is None or profit >= 0 else "loss")
     st.markdown("</div>", unsafe_allow_html=True)

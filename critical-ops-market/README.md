@@ -6,7 +6,7 @@ It also includes a standalone Streamlit version of the calculator in `streamlit_
 
 Features included:
 - Frontend: React + Vite + Tailwind UI with a Price Calculator and a sample Skin Card
-- Backend: Express server with /api/tax and /api/listings endpoints that enforce 25% buy tax and 20% sell tax
+- Backend: Express server with /api/tax and /api/listings endpoints that enforce 17.65% buy tax and 15% sell tax
 
 Local setup
 1. Ensure Node.js (18+) and npm are installed. Vite 5 requires Node.js 18 or newer.

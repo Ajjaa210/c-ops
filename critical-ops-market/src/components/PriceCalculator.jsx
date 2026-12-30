@@ -21,9 +21,9 @@ export default function PriceCalculator() {
   const validBuyingValue = !Number.isNaN(parsedBuyingValue) && parsedBuyingValue >= 0;
   const validSellingValue = !Number.isNaN(parsedSellingValue) && parsedSellingValue >= 0;
 
-  const buyingTax = validBuyingValue ? parsedBuyingValue * 0.25 : 0;
+  const buyingTax = validBuyingValue ? parsedBuyingValue * 0.1765 : 0;
   const totalBuyingCost = validBuyingValue ? parsedBuyingValue + buyingTax : 0;
-  const sellingTax = validSellingValue ? parsedSellingValue * 0.20 : 0;
+  const sellingTax = validSellingValue ? parsedSellingValue * 0.15 : 0;
   const netSellingValue = validSellingValue ? parsedSellingValue - sellingTax : 0;
   const profit = validBuyingValue && validSellingValue ? netSellingValue - totalBuyingCost : 0;
 
@@ -66,7 +66,7 @@ export default function PriceCalculator() {
           <strong>{validBuyingValue ? <CreditsAmount value={parsedBuyingValue} /> : '-'}</strong>
         </div>
         <div className="flex justify-between">
-          <span>Buying Tax (25%)</span>
+          <span>Buying Tax (17.65%)</span>
           <strong className="text-yellow-300">{validBuyingValue ? <CreditsAmount value={buyingTax} /> : '-'}</strong>
         </div>
         <div className="flex justify-between pt-3 border-t border-slate-700">
@@ -78,7 +78,7 @@ export default function PriceCalculator() {
           <strong>{validSellingValue ? <CreditsAmount value={parsedSellingValue} /> : '-'}</strong>
         </div>
         <div className="flex justify-between">
-          <span>Selling Tax (20%)</span>
+          <span>Selling Tax (15%)</span>
           <strong className="text-yellow-300">{validSellingValue ? <CreditsAmount value={sellingTax} /> : '-'}</strong>
         </div>
         <div className="flex justify-between">
